@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad – Gastonomo</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --accent: #6366f1;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 24px 0;
+      text-align: center;
+    }
+    header h1 { font-size: 1.6rem; color: var(--accent); }
+    header p  { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
+    main {
+      max-width: 760px;
+      margin: 48px auto;
+      padding: 0 24px 64px;
+    }
+    h2 {
+      font-size: 1.1rem;
+      color: var(--accent);
+      margin: 36px 0 12px;
+    }
+    p { color: var(--muted); margin-bottom: 12px; }
+    ul { color: var(--muted); padding-left: 20px; margin-bottom: 12px; }
+    ul li { margin-bottom: 6px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-top: 12px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 99px;
+      margin-bottom: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+      padding: 24px;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Gastonomo</h1>
+  <p>Política de Privacidad</p>
+</header>
+
+<main>
+  <div class="card">
+    <span class="badge">Resumen</span>
+    <p>
+      Gastonomo es una aplicación de finanzas personales que funciona completamente
+      <strong style="color:var(--text)">de forma local en tu dispositivo</strong>.
+      No recopilamos, almacenamos ni transmitimos ningún dato personal a servidores externos.
+    </p>
+  </div>
+
+  <h2>1. Información que recopilamos</h2>
+  <p>
+    Gastonomo <strong style="color:var(--text)">no recopila ningún dato personal</strong>.
+    Toda la información que ingresas en la aplicación (movimientos, préstamos, categorías y
+    configuración) se almacena exclusivamente en la base de datos local de tu dispositivo
+    mediante SQLite.
+  </p>
+
+  <h2>2. Uso de la información</h2>
+  <p>
+    Dado que no se recopila información, tampoco se utiliza con ningún propósito externo.
+    Los datos que introduces en la app solo se usan para mostrarte tus propias estadísticas
+    y resúmenes financieros dentro de la aplicación.
+  </p>
+
+  <h2>3. Compartición de datos con terceros</h2>
+  <p>
+    No compartimos, vendemos ni transferimos datos a terceros. La aplicación no incluye
+    SDKs de analítica, publicidad ni rastreo de ningún tipo.
+  </p>
+
+  <h2>4. Almacenamiento y seguridad</h2>
+  <p>
+    Todos los datos se guardan localmente en tu dispositivo Android usando SQLite.
+    La seguridad de esos datos depende de las protecciones que ofrece el sistema operativo
+    Android (cifrado de almacenamiento, sandbox de aplicaciones).
+  </p>
+  <p>
+    No realizamos copias de seguridad en la nube ni en servidores propios.
+  </p>
+
+  <h2>5. Permisos de la aplicación</h2>
+  <p>Gastonomo solicita únicamente los permisos mínimos necesarios:</p>
+  <ul>
+    <li><strong style="color:var(--text)">Almacenamiento local</strong> — para guardar tu base de datos financiera en el dispositivo.</li>
+  </ul>
+  <p>No se solicitan permisos de ubicación, cámara, contactos, micrófono ni red.</p>
+
+  <h2>6. Menores de edad</h2>
+  <p>
+    La aplicación no está dirigida a menores de 13 años. No recopilamos
+    intencionalmente información de menores.
+  </p>
+
+  <h2>7. Cambios en esta política</h2>
+  <p>
+    Si en el futuro actualizamos esta política, publicaremos la nueva versión en esta misma
+    página con la fecha de revisión actualizada. Te recomendamos revisarla periódicamente.
+  </p>
+
+  <h2>8. Contacto</h2>
+  <p>
+    Si tienes preguntas o inquietudes sobre esta política de privacidad, puedes
+    contactarnos a través del repositorio de la aplicación en GitHub:
+    <a href="https://github.com/eabl0306/gastonomo" style="color:var(--accent)">
+      github.com/eabl0306/gastonomo
+    </a>.
+  </p>
+</main>
+
+<footer>
+  <p>Última actualización: marzo de 2026 &nbsp;·&nbsp; Gastonomo</p>
+</footer>
+
+</body>
+</html>
